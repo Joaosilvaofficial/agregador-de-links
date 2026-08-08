@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            width: 100%;
+            height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            main {
+                width: 300px;
+                height: 300px;
+                border: 1px solid red;
+                position: relative;
+
+                div {
+                    width: 200px;
+                    height: 200px;
+                    position: absolute;
+                }
+
+                div:nth-child(1) {
+                    background-color: blue;
+                    top: 0;
+                    left: 0;
+                    z-index: 2;
+                }
+
+                div:nth-child(2) {
+                    background-color: #fff;
+                    bottom: 0;
+                    right: 0;
+                    z-index: 3;
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div></div>
+        <div>
+            <img src="https://flavioricardo.com.br/iconSetAPI/?icon=html,css&s=2&m=d&t=r" alt="">
+        </div>
+    </main>
+</body>
+
+</html>
